@@ -82,24 +82,6 @@ Target Variable:
 
 ---
 
-## 🚀 Installation
-
-```bash
-git clone https://github.com/yourusername/pulsar-star-prediction.git
-
-cd pulsar-star-prediction
-
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ Usage
-
-Run the notebook or Python script to reproduce the model training and evaluation.
-
----
-
 ## 📌 Future Improvements
 
 * Deep Learning implementation
